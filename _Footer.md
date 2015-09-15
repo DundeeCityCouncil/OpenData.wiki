@@ -1,0 +1,1 @@
+Published by the Dundee City Council IT GIS Team, for more information please [visit our website](http://www.dundeecity.gov.uk/chiefexec/GIS/INSPIRE) or [contact us](mailto:gis@dundeecity.gov.uk).
