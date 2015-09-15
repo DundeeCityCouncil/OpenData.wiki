@@ -17,7 +17,13 @@ Major GIS software, such as ArcGIS or QGIS, can use the services that we publish
 * [[QGIS|qgis-services]]
 * [[ArcGIS Desktop|Using-GIS-Services-in-ArcGIS]]
 
+#### Background Maps and other Contextual Data
+The Council don't provide background maps ourselves, and the background maps you see used on our website contain data licensed from the Ordnance Survey.  There is free and open background map data available, including from;
+* Open Street Map
+* Ordnance Survey    
+    To help you get started we provide a copy of OS Open Data maps for [download from our website](https://www.dundeecity.gov.uk/chiefexec/GIS/INSPIRE#os-opendata).  
 
+These can be freely used in your own GIS as permitted under the Open Government Licence.
 
 
 
