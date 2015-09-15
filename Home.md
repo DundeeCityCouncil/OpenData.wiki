@@ -14,7 +14,7 @@ _In your own Geographic Information System_
 
 Major GIS software, such as ArcGIS or QGIS, can use the services that we publish - and it's easy to drop our layers into a map.  Select an example below to view some more information on how to use our datasets;
 
-* [[QGIS]|qgis-services]
+* [[QGIS|qgis-services]]
 * [[ArcGIS Desktop|arcgis-services]]
 
 
