@@ -13,3 +13,7 @@ A Web Map Service (WMS) lets you add our layers to your map, where you can use t
 ![ArcGIS WMS Get Layers Dialogue](https://github.com/DundeeCityCouncil/OpenData/blob/master/wiki_resources/arcgis-wms-dialogue.png)
 4. Press OK to save the WMS in your GIS Servers Connections.  _It's a good idea to rename the connection that is created to something more helpful_.
 5. Add the layers to your map by selecting the new connection.
+
+
+#### Further Information
+The ArcGIS [OGC Service Layers Online help](http://desktop.arcgis.com/en/desktop/latest/map/web-maps-and-services/about-using-ogc-service-layers.htm) provides further information on [using Web Map Services](http://desktop.arcgis.com/en/desktop/latest/map/web-maps-and-services/adding-wms-services.htm) and [Web Feature Services](http://desktop.arcgis.com/en/desktop/latest/map/web-maps-and-services/adding-a-wfs-service-to-arcmap.htm) in ArcGIS Desktop.
