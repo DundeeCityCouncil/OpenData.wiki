@@ -17,7 +17,7 @@ Major GIS software, such as ArcGIS or QGIS, can use the services that we publish
 * [[QGIS|Using-Services-in-QGIS]]
 * [[ArcGIS Desktop|Using-GIS-Services-in-ArcGIS]]
 
-#### Background Maps and other Contextual Data
+#### Background Maps and Contextual Data
 The Council don't provide background maps ourselves, and the background maps you see used on our website contain data licensed from the Ordnance Survey which isn't freely available.
 
 There is, however, free and open background map data available including from;
