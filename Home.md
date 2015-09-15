@@ -1,0 +1,25 @@
+Welcome to our Geographic Information System Open Data Wiki.
+
+Here you can find some examples of how to use Geographic Information System (GIS) datasets published at [http://inspire.dundeecity.gov.uk/geoportal](http://inspire.dundeecity.gov.uk/geoportal). 
+
+## GIS Web Services
+Much of our GIS data has been published as OGC Services, either;
+* [Web Map Service](http://www.opengeospatial.org/standards/wms)
+* [Web Feature Service](http://www.opengeospatial.org/standards/wfs)
+
+These services allow different functionality - for example a Web Map Service (WMS) is great for mashing up a quick web map showing information about the City, whereas a Web Feature Service lets you download information to use locally, whether that's for analysis or further processing.
+
+### Getting started using Services
+_In your own Geographic Information System_
+
+Major GIS software, such as ArcGIS or QGIS, can use the services that we publish - and it's easy to drop our layers into a map.  Select an example below to view some more information on how to use our datasets;
+
+* [[QGIS]|qgis-services]
+* [[ArcGIS Desktop|arcgis-services]]
+
+
+
+
+
+
+
