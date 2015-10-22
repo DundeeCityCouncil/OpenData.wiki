@@ -11,3 +11,6 @@ http://inspire.dundeecity.gov.uk/geoserver/ldp/wms?service=WMS&version=1.3.0&req
 Click Okay and then Connect  
 
  You can then load individual layers from the data set. This connection is now stored permanently and can be recalled at any time by clicking the Add WMS/WMTS Icon again and selecting it from the drop down menu then clicking Connect.  
+
+#### Further Information
+You can follow the [QGIS Web Map Services tutorial](https://docs.qgis.org/2.6/en/docs/training_manual/online_resources/wms.html) for more examples of how to use web services in QGIS. 
