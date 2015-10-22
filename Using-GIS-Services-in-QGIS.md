@@ -1,7 +1,4 @@
-Adding and using a Web Map Service   
-
-ArcGIS Desktop supports both Web Map Services and Web Feature Services published by Dundee City Council  
-
+Adding and using a Web Map Service  
 
 A Web Map Service (WMS) lets you add our layers to your map, where you can use the identify tool to find out more information about a feature - for example the capacity of a proposed housing site.
 From the subsequent window select NewSelect the Add WMS/WMTS Icon from the left hand toolbar  
