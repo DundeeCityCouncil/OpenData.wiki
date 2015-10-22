@@ -3,7 +3,7 @@ Adding and using a Web Map Service
 A Web Map Service (WMS) lets you add our layers to your map, where you can use the identify tool to find out more information about a feature - for example the capacity of a proposed housing site.
 
 From the subsequent window select NewSelect the Add WMS/WMTS Icon from the left hand toolbar  
-![QGIS WMS Button](https://github.com/DundeeCityCouncil/OpenData/blob/master/wiki_resources/arcgis-wms-dialogue.png)
+![QGIS WMS Button](https://raw.githubusercontent.com/DundeeCityCouncil/OpenData/master/wiki_resources/qgis-wms-1.png)
 From the subsequent window select New  
 ![QGIS WMS Dialogue](https://raw.githubusercontent.com/DundeeCityCouncil/OpenData/master/wiki_resources/qgis-wms-2.png)
 Create a memorable name for the connection and fill in the URL for the Web Map Service which you get from the metadata. It will have WMS in the address and for local plans this is: 
